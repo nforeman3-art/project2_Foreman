@@ -1,0 +1,201 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #091426;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    background-color: #10243D;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #B9D6FF;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #77AFFF;
+}
+
+/* MAIN BODY */
+main {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+main h1 {
+    font-size: 40px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+    color: #C5D9F5;
+}
+
+/* FOREST IMAGE */
+.forest-image {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 35px;
+}
+
+.forest-image img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid #55749A;
+    border-radius: 8px;
+}
+
+/* STORY BOX */
+.story-box {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background-color: #172C49;
+    border: 2px solid #355577;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.story-box h2 {
+    color: #A9CCFF;
+    margin-bottom: 20px;
+}
+
+.story-box p {
+    color: #D6E1F1;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.story-box h3 {
+    color: #A9CCFF;
+    margin-bottom: 18px;
+}
+
+/* CHOICE BUTTONS */
+.choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    padding: 13px 20px;
+    background-color: #315A85;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #578BC5;
+    transform: translateY(-3px);
+}
+
+/* CHOICE LOG */
+.log-box {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #14243B;
+    border: 2px solid #355577;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.log-box h2 {
+    color: #A9CCFF;
+    margin-bottom: 15px;
+}
+
+.log-box p {
+    color: #CFDDF0;
+    margin-bottom: 15px;
+}
+
+#choice-log {
+    padding-left: 25px;
+    color: #D6E1F1;
+    line-height: 2;
+}
+
+#choice-log li {
+    padding: 5px;
+    border-bottom: 1px solid #304762;
+}
+
+/* CLEAR BUTTON */
+.clear-button {
+    margin-top: 20px;
+    background-color: #743D50;
+}
+
+.clear-button:hover {
+    background-color: #A64F68;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #10243D;
+    color: #A8BCD7;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 13px;
+    }
+
+    .story-box {
+        padding: 22px;
+    }
+
+    .choices {
+        flex-direction: column;
+    }
+
+    .choices button {
+        width: 100%;
+    }
+}
+
+

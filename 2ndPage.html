@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PARANOID - The Forest</title>
+    <link rel="stylesheet" href="2ndPage.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">PARANOID</div>
+
+        <nav>
+            <a href="Main page.html">Home</a>
+            <a href="2ndPage.html">Story</a>
+            <a href="Character.html">Character</a>
+        </nav>
+    </header>
+
+    <!-- MAIN BODY -->
+    <main id="home">
+         <a href="Main page.html">Back</a>
+
+        <h1>Home (Dark)</h1>
+
+        <!-- BEDROOM IMAGE -->
+        <div class="bedroom-image">
+            <img
+                src="11822017768552098.jpg"
+                alt="Bedroom"
+                width="300"
+                height="200"
+            >
+        </div>
+
+        <!-- STORY TEXT -->
+        <section class="story-box" id="story">
+
+            <h2>Sleep Deprived</h2>
+
+            <p id="story-text">
+                It was already 2am in the morning. You were suppose to fall asleep 
+                hours ago to get a full 8 hours. Now you'll be lucky if you even 
+                got 4. You tried everything to fall asleep, exercise, reading and even counting 
+                sheep but nothing seemed to work. You were exhausted. The last thing you think 
+                could help was a walk outside. It was cold enough and a short walk wouldn't hurt. 
+                You put on your coat and shoes and stepped outside. The air was crisp and the wind was cold.
+                 You could see your breath as you walked down the street. At the edge of the road there was a forest.
+                  Many people had told stories about the forest but most of them are truly just myths. You had been in that 
+                  forest many times and nothing ever happened. Stepping on those leaves filled you with great joy as you passed many
+                   trees. The wind at this point had calmed down. You walked until you were a bit too deep into the forest. As you walked 
+                   you thought about turning around. You had ventured out this way before but that was in the daylight, not in the pitch black. 
+                   Eventually you stopped. Then that's when you heard it, the rustling of leaves even after you stopped. moving. You turned, just 
+                   to see the outline of a figure, the figure was stilled at the sight of you seeing him. You turned on the flashlight on your phone, 
+                   pointing it straight at the man. That's when your heart sank. His face was so familiar, the reason being is that same face being plasted 
+                   all over the news for the pass few weeks. He was a serial killer. 19 bodies had been found and who knows how many more there could be.
+
+
+        
+
+                What will you do?
+            </p>
+
+            <h3>Make Your Choice:</h3>
+
+            <!-- CHOICE BUTTONS -->
+            <div class="choices">
+
+                <button onclick="makeChoice('Throw something')">
+                    Throw something
+                </button>
+
+                <button onclick="makeChoice('Run')">
+                    Run
+                </button>
+
+                <button onclick="makeChoice('Stay where you are')">
+                    Stay where you are
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- CHOICE LOG -->
+        <section class="log-box">
+
+            <h2>CHOICE LOG</h2>
+
+            <p>Your decisions will be recorded here:</p>
+
+            <ul id="choice-log">
+                <li>No choices made yet...</li>
+            </ul>
+
+            <button class="clear-button" onclick="clearLog()">
+                Clear Log
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        PARANOID | Every choice has a consequence.
+    </footer>
+
+    <script src="2ndPage.js"></script>
+
+</body>
+</html>
+
+
