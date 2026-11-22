@@ -102,31 +102,36 @@ button:hover {
 /* STORY SECTION */
 .story {
     min-height: 75vh;
-    display: flex;
+    text-align: center;
     align-items: center;
     justify-content: center;
-    padding: 100px 10%;
+    padding: 100px;
     background: #0B1C12;
+    margin-right: 20px;
+    margin-bottom: 20px;
+
 }
 
 .story-box {
     max-width: 850px;
     padding: 50px;
     background: #193C29;
-    border-left: 6px solid #83D18B;
+    border-left: 6px solid #021404;
     border-radius: 10px;
     box-shadow: 0 0 30px rgba(65, 160, 85, 0.15);
+    margin-left: 20px;
 }
 
 .story-box h2 {
-    color: #A8E5AD;
+    color: #244b27;
     font-size: 35px;
     margin-bottom: 25px;
     letter-spacing: 4px;
+    font-size: 35px;
 }
 
 .story-box p {
-    color: #D7E8D8;
+    color: #124215;
     line-height: 2;
     font-size: 17px;
 }
@@ -140,7 +145,7 @@ button:hover {
 }
 
 .character h2 {
-    color: #A8E5AD;
+    color: #1c4e20;
     font-size: 35px;
     margin-bottom: 35px;
 }
@@ -208,3 +213,14 @@ footer {
 }
 
 
+.music-toggle {
+    padding: 14px 30px;
+    background: #29163D;
+    color: #BB83E8;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}

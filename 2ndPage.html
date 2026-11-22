@@ -25,6 +25,9 @@
     <main id="home">
          <a href="Main page.html">Back</a>
 
+         
+</script>
+
         <h1>Home (Dark)</h1>
 
         <!-- BEDROOM IMAGE -->
@@ -35,7 +38,29 @@
                 width="300"
                 height="200"
             >
+
+            
         </div>
+        <audio id="bg-music" autoplay loop>
+    <source src="ES_I See You - Lennon Hutton.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" type="button">Play Music </button>
+
+<script>
+    const audio = document.getElementById("bg-music");
+    const toggleBtn = document.getElementById("music-toggle");
+
+    toggleBtn.addEventListener("click", () => {
+        if (audio.paused) {
+            audio.play();
+            toggleBtn.textContent = "Pause Music";
+        } else {
+            audio.pause();
+            toggleBtn.textContent = "Play Music";
+        }
+    }) ;
+    </script>
 
         <!-- STORY TEXT -->
         <section class="story-box" id="story">

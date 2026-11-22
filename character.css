@@ -87,6 +87,7 @@ main h1 {
     color: #D8B5FF;
     margin-bottom: 25px;
     font-size: 25px;
+    text-align: center;
 }
 
 .description-box p {
@@ -102,6 +103,7 @@ main h1 {
     overflow: hidden;
     border-radius: 12px;
     border: 2px solid #704C91;
+    margin-bottom: 20px;
 }
 
 .hands-image img {
@@ -148,6 +150,16 @@ footer {
     padding: 25px;
     color: #BFA7D6;
     margin-top: 50px;
+    margin-bottom: 20px
+}
+
+footer p {
+    font-size: 25px;
+    margin-bottom: 20px;
+    margin-top: 40px;
+    color: #817091;
+
+
 }
 
 /* MOBILE RESPONSIVENESS */
@@ -180,4 +192,97 @@ footer {
     }
 }
 
+
+button {
+    padding: 14px 30px;
+    background: #29163D;
+    color: #BB83E8;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    
+}
+
+
+.Eyes-sidebar {
+    background-color: #29163D;
+    border: 2px solid #704C91;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    height: fit-content;
+}
+
+.Eyes-sidebar h2 {
+    color: #D8B5FF;
+    font-size: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.Eyes-sidebar img {
+    width: 90%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #9C6BC4;
+    margin-bottom: 20px;
+}
+
+.Eyes-sidebar p {
+    color: #D8B5FF;
+    margin-top: 18px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+
+.House {
+    background-color: #29163D;
+    border: 2px solid #704C91;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    height: fit-content;
+}
+
+.House h3 {
+    color: #D8B5FF;
+    font-size: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.House img {
+    width: 90%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #9C6BC4;
+    margin-top: 20px;
+}
+
+.House li {
+    color: #D8B5FF;
+    margin-top: 18px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.description-box li {
+    color: #D8B5FF;
+    margin-top: 18px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.footer ul {
+    color: #d8b5ff;
+    margin-top: 18px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
 

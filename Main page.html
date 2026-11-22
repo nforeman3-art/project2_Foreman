@@ -49,13 +49,37 @@ Content Warning: This story will include talks of violence and sensitive topics.
 If not, enjoy.
 
                 </p>
+                 <button><a href= "2ndPage.html"> Play Chapter 1</button>
 
             </div>
 
             </section>
 
+            
 
         </Header>
+
+        <audio id="bg-music" autoplay loop>
+    <source src="ES_Nocturne in the Rain - Megan Wofford.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" type="button">Play Music </button>
+
+<script>
+    const audio = document.getElementById("bg-music");
+    const toggleBtn = document.getElementById("music-toggle");
+
+    toggleBtn.addEventListener("click", () => {
+        if (audio.paused) {
+            audio.play();
+            toggleBtn.textContent = "Pause Music";
+        } else {
+            audio.pause();
+            toggleBtn.textContent = "Play Music";
+        }
+    }) ;
+</script>
+
 
         <footer>
             <p>&copy; 2024 Paranoid. All rights reserved.</p>

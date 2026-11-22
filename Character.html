@@ -22,7 +22,7 @@
 
     <!-- MAIN CHARACTER PAGE -->
     <main>
-
+<section id="home" class="hero">
         <h1>CHARACTER PROFILE</h1>
 
         <div class="character-layout">
@@ -32,16 +32,16 @@
 
                 <section class="description-box">
 
-                    <h2>About you, Celine</h2>
+                    <h2>About You, Celine</h2>
 
-                    <p>
-                        Eye color: Brown
-                        Age: 23
-                        Status: Single
-                        Height: 5"5
-                        Background: Celine came from a normal upbringing. Perfect Grades and a Lovely Family
-                        Dig-: Normal
-                    </p>
+                
+                        <li> Eye color: Brown </li>
+                         <li>Age: 23 </li>
+                        <li>Status: Single </li>
+                       <li>Height: 5"5 </li>
+                        <li>Background: Celine came from a normal upbringing. Perfect Grades and a Lovely Family </li>
+                        <li>Diag-: Normal </li>
+                   
 
                 </section>
 
@@ -63,20 +63,94 @@
                     src="fall outfit.jpg"
                     alt="Character portrait">
 
-                <p>"I wish I never ran</p>
+                <p>"I wish I never ran"</p>
 
             </aside>
 
         </div>
 
-    </main>
 
+
+
+<div>
+    <aside class="Eyes-sidebar">
+
+        
+                <img
+                    src="Eyeye.jpg"
+                    alt="Stay Awake">
+
+                <p>"1..2.."</p>
+
+            </aside>
+
+</div>
+
+<div>
+    <aside class="House"> 
+
+    <h3>Where you live</h3>
+
+    <img src="Screenshot 2026-11-18 204348.png"
+    alt="My House"
+
+    <p> </p>
+    <li>"I really need to change the locks"</li>
+    
+
+   
+
+    </aside>
+</div>
+
+
+    </main>
+    <audio id="bg-music" autoplay loop>
+    <source src="ES_Creeping Anxiety - Anna Dager.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" type="button">Play Music
+    </button>
+
+<script>
+    const audio = document.getElementById("bg-music");
+    const toggleBtn = document.getElementById("music-toggle");
+
+    toggleBtn.addEventListener("click", () => {
+        if (audio.paused) {
+            audio.play();
+            toggleBtn.textContent = "Pause Music";
+        } else {
+            audio.pause();
+            toggleBtn.textContent = "Play Music";
+        }
+    }) ;
+</script>
+</section>
     <!-- FOOTER -->
     <footer>
         PARANOID | Help.
+
+        <p>Contact Us</p>
+
+        <ul> Email: tstudio@gmail.com</ul>
+        <ul> Phone Number: 909-218-2093</ul>
+        <ul> Hours of Operation: 9am-6pm </ul>
+
+        <style>
+ul {
+list-style-type: none; /* Removes bullets */
+padding: 0; /* Removes padding */
+margin: 0; /* Removes margin */
+}
+</style>
+
+        
+
+
+        
+    
     </footer>
 
 </body>
 </html>
-
-
