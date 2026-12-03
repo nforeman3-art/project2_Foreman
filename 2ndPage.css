@@ -158,3 +158,44 @@ footer {
 }
 
 
+/* CHOICE LOG */
+.log-box {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: #14243B;
+    border: 2px solid #355577;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.log-box h2 {
+    color: #A9CCFF;
+    margin-bottom: 15px;
+}
+
+.log-box p {
+    color: #CFDDF0;
+    margin-bottom: 15px;
+}
+
+#choice-log {
+    padding-left: 25px;
+    color: #D6E1F1;
+    line-height: 2;
+}
+
+#choice-log li {
+    padding: 5px;
+    border-bottom: 1px solid #304762;
+}
+
+/* CLEAR BUTTON */
+.clear-button {
+    margin-top: 20px;
+    background-color: #743D50;
+}
+
+.clear-button:hover {
+    background-color: #A64F68;
+}

@@ -91,18 +91,21 @@ But nothing seemed to work. You were exhausted. The last thing you think could h
 
             <h3>Make Your Choice:</h3>
 
-            <button onclick="makeChoice('Throw something')">
-                    Throw something
+             <div class="choices">
+
+
+            <button onclick="makeChoice('Take the Cigarette')">
+                    Take the Cigarette
                 </button>
 
 
-                <button onclick="makeChoice('Run')">
-                    Run
+                <button onclick="makeChoice('Leave Them')">
+                    Leave Them
                 </button>
 
 
-                <button onclick="makeChoice('Stay where you are')">
-                    Stay where you are
+                <button onclick="makeChoice('.')">
+                    .
                 </button>
 
 
@@ -111,6 +114,21 @@ But nothing seemed to work. You were exhausted. The last thing you think could h
             </div>
 
         </section>
+           <!-- CHOICE LOG -->
+        <section class="log-box">
+
+            <h2>CHOICE LOG</h2>
+
+            <p>Your decisions will be recorded here:</p>
+
+            <ul id="choice-log">
+                <li>No choices made yet...</li>
+            </ul>
+
+            <button class="clear-button" onclick="clearLog()">
+                Clear Log
+            </button>
+
 
         </section>
 
